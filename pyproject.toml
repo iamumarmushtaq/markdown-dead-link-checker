@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "markdown-dead-link-checker"
+version = "0.1.0"
+description = "Find broken relative links, anchors, references and images in Markdown, offline."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["markdown", "documentation", "link-checker", "open-source-hygiene", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/markdown-dead-link-checker"
+
+[project.scripts]
+markdown-dead-link-checker = "markdown_dead_link_checker:main"
+
+[tool.setuptools]
+py-modules = ["markdown_dead_link_checker"]
